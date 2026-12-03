@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panel de administración de Sabor Exclusivo.">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Panel Administrador</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animacion.css">
+    <link rel="stylesheet" href="css/panel.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ir al Sitio Web</a></li>
+                <li><a href="panel-admin.html">Panel de Control</a></li>
+                <li><a href="login.html" style="color: #d9534f;">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Panel de Administrador</h1>
+            <p>Gestiona restaurantes, usuarios y solicitudes de Sabor Exclusivo.</p>
+        </section>
+
+        <section class="seccion">
+
+            <h2>Resumen General</h2>
+
+            <div class="dashboard-grid animar-fade-in">
+
+                <div class="stat-card">
+                    <div class="stat-number">500</div>
+                    <div class="stat-label">Restaurantes activos</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">12 480</div>
+                    <div class="stat-label">Clientes registrados</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">3 215</div>
+                    <div class="stat-label">Reservas este mes</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number" id="statPendientes">3</div>
+                    <div class="stat-label">Solicitudes pendientes</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="seccion fondo-claro">
+
+            <h2>Solicitudes Pendientes de Restaurantes</h2>
+            <p class="subtitulo">Aprueba o rechaza los nuevos locales que desean unirse.</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Restaurante</th>
+                        <th>RUC</th>
+                        <th>Categoría</th>
+                        <th>Fecha de solicitud</th>
+                        <th>Estado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaPendientes">
+                    <tr>
+                        <td>La Trattoria del Sur</td>
+                        <td>20451234567</td>
+                        <td>Restaurante</td>
+                        <td>12/06/2026</td>
+                        <td><span class="badge badge-pendiente">Pendiente</span></td>
+                        <td>
+                            <div class="tabla-acciones">
+                                <a href="#" class="boton-mini boton-aprobar" onclick="aprobarRestaurante(this); return false;">Aprobar</a>
+                                <a href="#" class="boton-mini boton-rechazar" onclick="rechazarRestaurante(this); return false;">Rechazar</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Café Aroma</td>
+                        <td>20457654321</td>
+                        <td>Cafetería</td>
+                        <td>11/06/2026</td>
+                        <td><span class="badge badge-pendiente">Pendiente</span></td>
+                        <td>
+                            <div class="tabla-acciones">
+                                <a href="#" class="boton-mini boton-aprobar" onclick="aprobarRestaurante(this); return false;">Aprobar</a>
+                                <a href="#" class="boton-mini boton-rechazar" onclick="rechazarRestaurante(this); return false;">Rechazar</a>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>El Rincón Chifa</td>
+                        <td>20459876543</td>
+                        <td>Chifa</td>
+                        <td>10/06/2026</td>
+                        <td><span class="badge badge-pendiente">Pendiente</span></td>
+                        <td>
+                            <div class="tabla-acciones">
+                                <a href="#" class="boton-mini boton-aprobar" onclick="aprobarRestaurante(this); return false;">Aprobar</a>
+                                <a href="#" class="boton-mini boton-rechazar" onclick="rechazarRestaurante(this); return false;">Rechazar</a>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <section class="seccion">
+
+            <h2>Restaurantes Aprobados Recientemente</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Restaurante</th>
+                        <th>Categoría</th>
+                        <th>Fecha de aprobación</th>
+                        <th>Estado</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaAprobados">
+                    <tr>
+                        <td>Zig Zag</td>
+                        <td>Restaurante</td>
+                        <td>05/06/2026</td>
+                        <td><span class="badge badge-aprobado">Aprobado</span></td>
+                        <td><a href="panel-restaurante.html" class="boton-mini boton-aprobar">Ver panel</a></td>
+                    </tr>
+                    <tr>
+                        <td>Bue</td>
+                        <td>Cafetería</td>
+                        <td>02/06/2026</td>
+                        <td><span class="badge badge-aprobado">Aprobado</span></td>
+                        <td><a href="panel-restaurante.html" class="boton-mini boton-aprobar">Ver panel</a></td>
+                    </tr>
+                    <tr>
+                        <td>Edo Sushi Bar</td>
+                        <td>Restaurante</td>
+                        <td>28/05/2026</td>
+                        <td><span class="badge badge-aprobado">Aprobado</span></td>
+                        <td><a href="panel-restaurante.html" class="boton-mini boton-aprobar">Ver panel</a></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <section class="seccion fondo-claro">
+            <h2>Módulo de Operaciones y Datos</h2>
+            <p class="subtitulo">
+                Resultados procesados y visualizados.
+            </p>
+            <div id="demoDatos" class="demo-contenedor"></div>
+        </section>
+
+        <section class="seccion">
+            <h2>Consola de Gestión Administrativa</h2>
+            <p class="subtitulo">Herramientas de control de aforo y asignación de mesas.</p>
+
+            <div class="demo-botones">
+                <button type="button" onclick="demoIfElse()">Validar Aforo</button>
+                <button type="button" onclick="demoWhile()">Asignar Mesas</button>
+            </div>
+
+            <div id="demoControl" class="demo-contenedor"></div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <h2>Monitor de Navegación del Sistema</h2>
+            <p class="subtitulo">Navegación entre nodos de restaurantes y platos.</p>
+
+            <div id="arbolDemo" class="demo-arbol">
+
+                <div id="restaurante-zigzag" class="nodo">
+                    <span class="nodo-titulo">Restaurante: Zig Zag</span>
+                    <div class="nodo-hijos">
+                        <p class="item">Plato: Carne a la piedra</p>
+                        <p class="item">Plato: Fondue de queso</p>
+                        <p class="item">Plato: Lomo saltado</p>
+                    </div>
+                </div>
+
+                <div id="restaurante-bue" class="nodo">
+                    <span class="nodo-titulo">Restaurante: Bue</span>
+                    <div class="nodo-hijos">
+                        <p class="item">Plato: Café Americano</p>
+                        <p class="item">Plato: Brunch</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="demo-botones">
+                <button type="button" onclick="demoGetElementById()">Buscar Restaurante por ID</button>
+                <button type="button" onclick="demoQuerySelector()">Buscar el Primer Plato</button>
+                <button type="button" onclick="demoParent()">Ver Restaurante del Plato</button>
+                <button type="button" onclick="demoChildren()">Ver Menú</button>
+                <button type="button" onclick="demoNext()">Ver Siguiente Plato</button>
+                <button type="button" onclick="demoPrevious()">Ver Plato Anterior</button>
+                <button type="button" onclick="demoFirstLast()">Ver Primer y Último Plato</button>
+            </div>
+
+            <div id="demoDom" class="demo-contenedor"></div>
+        </section>
+
+        <section class="cta">
+            <h2>¿Necesitas registrar un local manualmente?</h2>
+            <p>Puedes crear un restaurante desde el panel de administración.</p>
+            <a href="panel-restaurante.html" class="boton">Registrar restaurante</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Panel de administración.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Ir al Sitio Web</a></p>
+                <p><a href="login.html">Cerrar sesión</a></p>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <p>admin@saborexclusivo.com</p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">2026 Sabor Exclusivo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/datos.js" defer></script>
+    <script src="js/control.js" defer></script>
+    <script src="js/dom.js" defer></script>
+
+</body>
+
+</html>

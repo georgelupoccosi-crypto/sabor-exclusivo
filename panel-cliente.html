@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panel personal del cliente en Sabor Exclusivo.">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Mi Panel</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animacion.css">
+    <link rel="stylesheet" href="css/panel.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reservas.html">Hacer Reserva</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="login.html" style="color: #d9534f;">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Mi Panel de Cliente</h1>
+            <p>Bienvenida, Lucía. Estas son tus reservas y favoritos.</p>
+        </section>
+
+        <section class="seccion">
+
+            <h2>Resumen Personal</h2>
+
+            <div class="dashboard-grid animar-fade-in">
+
+                <div class="stat-card">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">Próximas reservas</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">14</div>
+                    <div class="stat-label">Reservas totales</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Locales favoritos</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">9</div>
+                    <div class="stat-label">Reseñas escritas</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="seccion fondo-claro">
+
+            <h2>Tu Próxima Reserva</h2>
+
+            <div class="proxima-reserva">
+                <div>
+                    <h3>Zig Zag</h3>
+                    <p><strong>Fecha:</strong> 18/06/2026 &nbsp;·&nbsp; <strong>Hora:</strong> 20:00</p>
+                    <p><strong>Personas:</strong> 4 &nbsp;·&nbsp; <strong>Ocasión:</strong> Cumpleaños</p>
+                </div>
+                <div class="codigo">RES-0412</div>
+            </div>
+
+        </section>
+
+        <section class="seccion">
+
+            <h2>Mis Reservas</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Local</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Personas</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Zig Zag</td>
+                        <td>18/06/2026</td>
+                        <td>20:00</td>
+                        <td>4</td>
+                        <td><span class="badge badge-aprobado">Confirmada</span></td>
+                    </tr>
+                    <tr>
+                        <td>Bue</td>
+                        <td>22/06/2026</td>
+                        <td>10:30</td>
+                        <td>2</td>
+                        <td><span class="badge badge-aprobado">Confirmada</span></td>
+                    </tr>
+                    <tr>
+                        <td>Edo Sushi Bar</td>
+                        <td>10/06/2026</td>
+                        <td>21:00</td>
+                        <td>3</td>
+                        <td><span class="badge badge-rechazado">Cancelada</span></td>
+                    </tr>
+                    <tr>
+                        <td>Chicha</td>
+                        <td>02/06/2026</td>
+                        <td>13:00</td>
+                        <td>5</td>
+                        <td><span class="badge badge-aprobado">Completada</span></td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <section class="seccion fondo-claro">
+
+            <h2>Mis Locales Favoritos</h2>
+
+            <div class="contenedor-categorias">
+
+                <article class="card">
+                    <img src="img/destacado1.jpg" alt="Chicha">
+                    <h3>Chicha</h3>
+                    <p>Restaurante moderno con experiencia gastronómica exclusiva.</p>
+                    <a href="destacados.html" class="boton">Ver local</a>
+                </article>
+
+                <article class="card">
+                    <img src="img/destacado2.jpg" alt="Lautrec Cafe">
+                    <h3>Lautrec Cafe</h3>
+                    <p>Espacio perfecto para disfrutar café y postres.</p>
+                    <a href="destacados.html" class="boton">Ver local</a>
+                </article>
+
+                <article class="card">
+                    <img src="img/destacado3.jpg" alt="Las Espadas de Manolo">
+                    <h3>Las Espadas de Manolo</h3>
+                    <p>Especialistas en carnes y parrillas familiares.</p>
+                    <a href="destacados.html" class="boton">Ver local</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion">
+            <h2>Consola de Cliente y Reservas</h2>
+            <p class="subtitulo">Prueba las funciones interactivas de tu cuenta.</p>
+
+            <div class="demo-botones">
+                <button type="button" onclick="demoElseIf()">Calificar Restaurante</button>
+                <button type="button" onclick="demoSwitch()">Buscar Locales</button>
+                <button type="button" onclick="demoFor()">Mis Reservas</button>
+                <button type="button" onclick="demoForEach()">Ver Categorías</button>
+                <button type="button" onclick="demoConfirm()">Confirmar Reserva</button>
+            </div>
+
+            <div id="demoControl" class="demo-contenedor"></div>
+        </section>
+
+        <section class="cta">
+            <h2>¿Quieres reservar de nuevo?</h2>
+            <p>Explora nuevos locales y vive una experiencia diferente.</p>
+            <a href="reservas.html" class="boton">Hacer una reserva</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Tu panel personal.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Inicio</a></p>
+                <p><a href="reservas.html">Reservas</a></p>
+                <p><a href="login.html">Cerrar sesión</a></p>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <p>clientes@saborexclusivo.com</p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">2026 Sabor Exclusivo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/control.js" defer></script>
+</body>
+</html>

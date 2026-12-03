@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conoce la historia de Sabor Exclusivo y contáctanos.">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Contacto</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animacion.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="destacados.html">Destacados</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="galeria.html">Galería</a></li>                
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="reclamos.html">Reclamos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Nuestra Historia</h1>
+            <p>El sabor que conecta personas y experiencias.</p>
+        </section>
+
+        <section class="seccion historia">
+            <h2>Los antojos no esperan</h2>
+            <p class="subtitulo">
+                Te invitamos a descubrir el Sabor Exclusivo más cercano.
+            </p>
+
+            <div class="historia-contenido">
+                <p>
+                    <strong>Todo comenzó en 2018</strong>, cuando tres amigos arequipeños 
+                    se encontraron con un problema común: querían salir a cenar, pero no 
+                    sabían dónde. Las recomendaciones de boca en boca ya no eran suficientes, 
+                    y las guías tradicionales no mostraban los lugares que realmente valían 
+                    la pena.
+                </p>
+
+                <p>
+                    Fue entonces cuando <strong>Gabriela, George y Matias</strong> decidieron 
+                    crear una plataforma donde los propios comensales pudieran compartir sus 
+                    experiencias, calificar los locales y descubrir nuevos sabores. Así nació 
+                    <strong>Sabor Exclusivo</strong>, un espacio pensado para conectar a los 
+                    amantes de la buena comida con los mejores restaurantes, cafeterías, 
+                    bares y chifas de la ciudad.
+                </p>
+
+                <p>
+                    Hoy, más de <strong>500 locales</strong> forman parte de nuestra comunidad, 
+                    y cada día ayudamos a cientos de personas a encontrar su próxima 
+                    experiencia gastronómica inolvidable.
+                </p>
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <h2>¿Cómo funcionan nuestras reservas?</h2>
+            <p class="subtitulo">
+                Reservar tu mesa nunca fue tan fácil. Tres pasos simples:
+            </p>
+
+            <div class="pasos">
+                <div class="paso">
+                    <div class="numero">1</div>
+                    <h3>Busca y elige</h3>
+                    <p>Explora por categorías y encuentra el lugar ideal según tu antojo.</p>
+                </div>
+
+                <div class="paso">
+                    <div class="numero">2</div>
+                    <h3>Reserva tu mesa</h3>
+                    <p>Selecciona fecha, hora y número de personas. Recibirás confirmación inmediata.</p>
+                </div>
+
+                <div class="paso">
+                    <div class="numero">3</div>
+                    <h3>Disfruta</h3>
+                    <p>Llega al local, presenta tu código de reserva y disfruta tu experiencia.</p>
+                </div>
+            </div>
+
+            <a href="reservas.html" class="boton">Hacer una reserva</a>
+        </section>
+
+        <section class="seccion">
+            <h2>Contáctanos</h2>
+            <p class="subtitulo">
+                ¿Tienes alguna consulta, sugerencia o quieres registrar tu restaurante? Escríbenos.
+            </p>
+
+            <div class="contacto-wrapper">
+
+                <form action="#" method="post" class="form-contacto" data-confirmacion="¡Mensaje enviado!\n\nNuestro equipo te responderá a la brevedad.">
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre completo" required>
+
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="+51 987 654 321" required>
+
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+                    <label for="tipo">Tipo de solicitud:</label>
+                    <select id="tipo" name="tipo" required>
+                        <option value="">Seleccione una opción</option>
+                        <option value="consulta">Consulta general</option>
+                        <option value="negocio">Registrar mi restaurante</option>
+                        <option value="reserva">Problema con una reserva</option>
+                        <option value="reclamo">Reclamo</option>
+                        <option value="sugerencia">Sugerencia</option>
+                    </select>
+
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escriba su mensaje" required></textarea>
+
+                    <label class="terminos">
+                        <input type="checkbox" name="terminos" required>
+                        Acepto los términos y condiciones.
+                    </label>
+
+                    <button type="submit">Enviar mensaje</button>
+                </form>
+
+                <aside class="info-contacto">
+                    <h3>Información de contacto</h3>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/geo-alt.svg" alt="Dirección" class="icono">
+                            Dirección
+                        </h4>
+                        <p>Calle Mercaderes 123,<br>Cercado, Arequipa - Perú</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/telephone.svg" alt="Teléfono" class="icono">
+                            Teléfono
+                        </h4>
+                        <p>(054) 308700<br>+51 966 358 550 (WhatsApp)</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4> 
+                            <img src="img/iconos/envelope.svg" alt="Correo" class="icono">                            
+                            Correos
+                        </h4>
+                        <p>contacto@saborexclusivo.com<br>marketing@saborexclusivo.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/stopwatch-fill.svg" alt="Horario" class="icono">                            
+                            Horario de atención
+                        </h4>
+                        <p>Lunes a Sábado: 9:00 - 20:00<br>Domingo: 10:00 - 14:00</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>Síguenos</h4>
+                        <div class="redes-sociales">
+                            <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                                <img src="img/iconos/facebook.svg" alt="Facebook">
+                            </a>
+                            <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+                                <img src="img/iconos/instagram.svg" alt="Instagram">
+                            </a>                            
+                            <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok">
+                                <img src="img/iconos/tiktok.svg" alt="TikTok">
+                            </a>
+                        </div>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+        <section class="seccion fondo-claro">
+            <h2>Encuéntranos</h2>
+            <div class="mapa">
+                <iframe 
+                    title="Mapa de ubicación de Sabor Exclusivo en Arequipa"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3827.063!2d-71.5368!3d-16.3988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDIzJzU1LjciUyA3McKwMzInMTIuNSJX!5e0!3m2!1ses!2spe!4v1234567890"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Descubre nuevas experiencias.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Inicio</a></p>
+                <p><a href="blog.html">Blog</a></p>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <p>contacto@saborexclusivo.com</p>
+            </div>
+        </div>
+        <p class="copyright">2026 Sabor Exclusivo</p>
+    </footer>
+    <script src="js/main.js" defer></script>
+    <script src="js/formularios.js" defer></script>
+
+</body>
+</html>

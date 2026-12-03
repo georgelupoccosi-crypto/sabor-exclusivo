@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserva tu mesa en los mejores bares, cafeterías, restaurantes y chifas de Arequipa con Sabor Exclusivo.">
+    <meta name="keywords" content="reservas, reservar mesa, restaurantes Arequipa, Sabor Exclusivo">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Reservas</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animacion.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="destacados.html">Destacados</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="galeria.html">Galería</a></li>                
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="reclamos.html">Reclamos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Reserva tu Mesa</h1>
+            <p>Elige tu local favorito, indica fecha y hora, y recibe tu código de reserva al instante.</p>
+        </section>
+
+        <section class="seccion">
+            <h2>Formulario de Reserva</h2>
+            <p class="subtitulo">Todos los campos marcados con (*) son obligatorios.</p>
+
+            <div class="contacto-wrapper">
+
+                <form action="#" method="post" class="form-contacto" id="formReserva">
+
+                    <label for="nombre-res">Nombre completo (*):</label>
+                    <input type="text" id="nombre-res" name="nombre-res" placeholder="Nombres y apellidos" required>
+
+                    <label for="correo-res">Correo electrónico (*):</label>
+                    <input type="email" id="correo-res" name="correo-res" placeholder="ejemplo@correo.com" required>
+
+                    <label for="telefono-res">Teléfono / WhatsApp (*):</label>
+                    <input type="tel" id="telefono-res" name="telefono-res" placeholder="+51 987 654 321" required>
+
+                    <label for="local-res">Local (*):</label>
+                    <select id="local-res" name="local-res" required>
+                        <option value="">Seleccione un local</option>
+                        <option value="chicha">Chicha</option>
+                        <option value="lautrec">Lautrec Cafe</option>
+                        <option value="espadas">Las Espadas de Manolo</option>
+                        <option value="zigzag">Zig Zag</option>
+                        <option value="bue">Bue</option>
+                        <option value="edo">Edo Sushi Bar</option>
+                    </select>
+
+                    <label for="fecha-res">Fecha (*):</label>
+                    <input type="date" id="fecha-res" name="fecha-res" required>
+
+                    <label for="hora-res">Hora (*):</label>
+                    <input type="time" id="hora-res" name="hora-res" min="09:00" max="23:00" step="900" required>
+
+                    <label for="personas">Número de personas (*):</label>
+                    <input type="number" id="personas" name="personas" min="1" max="50" value="2" required>
+
+                    <label for="ocasion-res">Ocasión:</label>
+                    <select id="ocasion-res" name="ocasion-res">
+                        <option value="">Ninguna en especial</option>
+                        <option value="cumpleanos">Cumpleaños</option>
+                        <option value="aniversario">Aniversario</option>
+                        <option value="negocios">Reunión de negocios</option>
+                        <option value="familiar">Reunión familiar</option>
+                    </select>
+
+                    <label for="comentarios-res">Comentarios adicionales:</label>
+                    <textarea id="comentarios-res" name="comentarios-res" rows="4" placeholder="Alergias, ubicación preferida, decoración, etc."></textarea>
+
+                    <label class="terminos">
+                        <input type="checkbox" name="terminos" required>
+                        Acepto los términos y condiciones y la política de privacidad.
+                    </label>
+
+                    <button type="submit">Confirmar reserva</button>
+                </form>
+
+                <aside class="info-contacto">
+                    <h3>Información útil</h3>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/stopwatch-fill.svg" alt="Horario" class="icono">
+                            Confirmación
+                        </h4>
+                        <p>Recibirás un código de reserva al instante. Preséntalo al llegar al local.</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/telephone.svg" alt="Teléfono" class="icono">
+                            Teléfono
+                        </h4>
+                        <p>(054) 308700<br>+51 966 358 550 (WhatsApp)</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/envelope.svg" alt="Correo" class="icono">
+                            Correo
+                        </h4>
+                        <p>reservas@saborexclusivo.com</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h4>
+                            <img src="img/iconos/geo-alt.svg" alt="Dirección" class="icono">
+                            Dirección
+                        </h4>
+                        <p>Calle Mercaderes 123,<br>Cercado, Arequipa - Perú</p>
+                    </div>
+                </aside>
+
+            </div>
+        </section>
+
+        <section class="cta">
+            <h2>¿Buscas inspiración?</h2>
+            <p>Descubre nuestras promociones y lugares destacados antes de reservar.</p>
+            <a href="promociones.html" class="boton">Ver promociones</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Descubre nuevas experiencias.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Inicio</a></p>
+                <p><a href="reservas.html">Reservas</a></p>
+                <p><a href="contacto.html">Contacto</a></p>
+            </div>
+            <div>
+                <h3>Síguenos</h3>
+                <div class="redes-sociales">
+                    <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                        <img src="img/iconos/facebook.svg" alt="Facebook">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+                        <img src="img/iconos/instagram.svg" alt="Instagram">
+                    </a>
+                    <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok">
+                        <img src="img/iconos/tiktok.svg" alt="TikTok">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">2026 Sabor Exclusivo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/reservas.js" defer></script>
+
+</body>
+</html>

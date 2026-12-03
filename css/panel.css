@@ -1,0 +1,453 @@
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.stat-card {
+    background-color: #151515;
+    border: 1px solid #c9a227;
+    border-radius: 10px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(201, 162, 39, 0.4);
+}
+
+.stat-card .stat-number {
+    color: #c9a227;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.stat-card .stat-label {
+    color: #cccccc;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.fondo-claro .stat-card {
+    background-color: #f4ecd3;
+    border-color: #a67c00;
+}
+
+.fondo-claro .stat-card .stat-number {
+    color: #a67c00;
+}
+
+.fondo-claro .stat-card .stat-label {
+    color: #555555;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-pendiente { background-color: #f4ecd3; color: #a67c00; }
+.badge-aprobado  { background-color: #d4edda; color: #155724; }
+.badge-rechazado { background-color: #f8d7da; color: #721c24; }
+.badge-cancelado { background-color: #e2e3e5; color: #383d41; }
+
+.tabla-acciones {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.boton-mini {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.boton-aprobar  { background-color: #c9a227; color: #111111; }
+.boton-aprobar:hover  { background-color: #a67c00; color: #ffffff; }
+.boton-rechazar { background-color: #111111; color: #ffffff; }
+.boton-rechazar:hover { background-color: #333333; }
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 25px;
+}
+
+.form-grid .form-full {
+    grid-column: 1 / -1;
+}
+
+.proxima-reserva {
+    background: linear-gradient(135deg, #c9a227 0%, #a67c00 100%);
+    color: #111111;
+    border-radius: 10px;
+    padding: 35px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.proxima-reserva h3 {
+    color: #111111;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.proxima-reserva p { color: #111111; margin: 4px 0; }
+
+.proxima-reserva .codigo {
+    background-color: #111111;
+    color: #c9a227;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.promo-card {
+    background-color: #ffffff;
+    color: #111111;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(201, 162, 39, 0.25);
+    transition: all 0.3s ease;
+    position: relative;
+    padding-bottom: 25px;
+}
+
+.promo-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(201, 162, 39, 0.5);
+}
+
+.promo-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.promo-descuento {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #c9a227;
+    color: #111111;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.promo-card h3 {
+    color: #a67c00;
+    margin: 20px 20px 10px;
+}
+
+.promo-card p { color: #444444; padding: 0 20px; margin-bottom: 15px; }
+
+.promo-card .precio {
+    padding: 0 20px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.promo-card .precio-antes {
+    color: #888888;
+    text-decoration: line-through;
+    font-size: 15px;
+}
+
+.promo-card .precio-ahora {
+    color: #a67c00;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.promo-card .boton {
+    margin: 0 20px;
+}
+
+.login-wrapper {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+.login-wrapper .form-contacto { 
+    margin-top: 0; 
+}
+
+.login-wrapper input[type="radio"] {
+    display: none !important;
+}
+
+.demo-contenedor {
+    background-color: #151515;
+    border: 1px solid #c9a227;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 25px;
+    text-align: left;
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.demo-titulo {
+    color: #c9a227;
+    font-size: 18px;
+    margin: 22px 0 12px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 8px;
+}
+
+.demo-titulo:first-child {
+    margin-top: 0;
+}
+
+.demo-fila {
+    padding: 8px 0;
+    color: #cccccc;
+    font-size: 14px;
+    border-bottom: 1px dashed #222;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.demo-fila strong {
+    color: #ffffff;
+}
+
+.demo-fila span {
+    color: #c9a227;
+    font-weight: bold;
+}
+
+.demo-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin: 25px 0;
+}
+
+.demo-botones button {
+    background-color: #c9a227;
+    color: #111111;
+    border: 2px solid #c9a227;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.demo-botones button:hover {
+    background-color: #111111;
+    color: #c9a227;
+    transform: translateY(-3px);
+}
+
+.demo-arbol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.nodo {
+    background-color: #151515;
+    border: 2px solid #c9a227;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.nodo-titulo {
+    display: block;
+    color: #c9a227;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 8px;
+}
+
+.nodo-hijos {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nodo-hijos .item {
+    background-color: #0b0b0b;
+    color: #cccccc;
+    padding: 10px 15px;
+    border-radius: 6px;
+    border-left: 3px solid #c9a227;
+    font-size: 14px;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .dashboard-grid { grid-template-columns: repeat(2, 1fr); }
+    .form-grid      { grid-template-columns: 1fr; }
+    .demo-arbol     { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+    .dashboard-grid { grid-template-columns: 1fr; }
+    .proxima-reserva { flex-direction: column; text-align: center; }
+    .tabla-acciones { flex-direction: column; }
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 3000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.modal.modal-visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-contenido {
+    background-color: #ffffff;
+    color: #111111;
+    padding: 35px;
+    border-radius: 10px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    border-top: 5px solid #c9a227;
+}
+
+.modal-contenido .cerrar {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    color: #111111;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.modal-contenido input, 
+.modal-contenido textarea {
+    width: 100%;
+}
+/* ---------- Gestión de menú (CRUD) ---------- */
+.herramientas-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+.herramientas-menu input[type="search"] {
+    flex: 1 1 260px;
+    max-width: 380px;
+    margin: 0;
+}
+
+.herramientas-menu select {
+    flex: 0 1 220px;
+    margin: 0;
+}
+
+.estadisticas-menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.estadisticas-menu div {
+    background-color: #111111;
+    color: #ffffff;
+    border-top: 4px solid #c9a227;
+    border-radius: 8px;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.estadisticas-menu span {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    color: #c9a227;
+}
+
+.estadisticas-menu small {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+}
+
+.boton-peligro {
+    background-color: #111111;
+    color: #d9534f;
+    border: 1px solid #d9534f;
+}
+
+.boton-secundario {
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #111111;
+}
+
+.acciones-plato {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.detalle-plato {
+    font-size: 13px;
+    color: #666666;
+}
+
+.mensaje-vacio {
+    text-align: center;
+    width: 100%;
+}
+
+tfoot th {
+    background-color: #111111;
+    color: #c9a227;
+}

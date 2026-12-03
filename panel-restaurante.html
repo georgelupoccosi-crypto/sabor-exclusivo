@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Panel del restaurante en Sabor Exclusivo.">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Panel Restaurante</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+        <link rel="stylesheet" href="css/animacion.css">
+    <link rel="stylesheet" href="css/panel.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+        <nav>
+            <ul>
+                <!-- Menú corto para el restaurante logueado -->
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="panel-restaurante.html">Mi Local</a></li>
+                <li><a href="login.html" style="color: #d9534f;">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Panel del Restaurante</h1>
+            <p>Bienvenido, Zig Zag. Gestiona tu local y tus reservas.</p>
+        </section>
+
+        <section class="seccion">
+
+            <h2>Resumen del Local</h2>
+
+            <div class="dashboard-grid animar-fade-in">
+
+                <div class="stat-card">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Reservas hoy</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">124</div>
+                    <div class="stat-label">Reservas este mes</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">4.8</div>
+                    <div class="stat-label">Calificación promedio</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number">S/ 7 850</div>
+                    <div class="stat-label">Ingresos estimados</div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="seccion fondo-claro">
+
+            <h2>Gestión de Menú</h2>
+            <p class="subtitulo">Agrega, busca, edita, ordena o elimina los platos disponibles.</p>
+
+            <div class="herramientas-menu">
+                <input type="search" id="buscarPlato" placeholder="Buscar plato por nombre o descripción...">
+                <select id="ordenarPlatos" aria-label="Ordenar platos">
+                    <option value="ninguno">Orden original</option>
+                    <option value="nombre-asc">Nombre (A-Z)</option>
+                    <option value="nombre-desc">Nombre (Z-A)</option>
+                    <option value="precio-asc">Precio (menor a mayor)</option>
+                    <option value="precio-desc">Precio (mayor a menor)</option>
+                </select>
+                <a href="javascript:void(0)" class="boton" onclick="abrirModalPlato()">+ Agregar nuevo plato</a>
+                <a href="javascript:void(0)" class="boton boton-secundario" id="btnRestaurar">Restaurar menú</a>
+            </div>
+
+            <div class="estadisticas-menu">
+                <div><span id="statPlatos">0</span><small>Platos en el menú</small></div>
+                <div><span id="statPromedio">S/ 0.00</span><small>Precio promedio</small></div>
+                <div><span id="statMasCaro">-</span><small>Plato más caro</small></div>
+                <div><span id="statIngresos">S/ 0.00</span><small>Ingresos de la semana</small></div>
+            </div>
+
+            <div class="contenedor-categorias" id="contenedorMenu"></div>
+
+        </section>
+
+        <section class="seccion">
+
+            <h2>Ventas de la Semana por Plato</h2>
+            <p class="subtitulo">Unidades vendidas de lunes a domingo (arreglo bidimensional).</p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plato</th>
+                        <th>Lun</th><th>Mar</th><th>Mié</th><th>Jue</th><th>Vie</th><th>Sáb</th><th>Dom</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="cuerpoVentas"></tbody>
+                <tfoot id="pieVentas"></tfoot>
+            </table>
+
+        </section>
+
+        <section class="cta">
+            <h2>¿Listo para cerrar sesión?</h2>
+            <p>Gracias por gestionar tu local en Sabor Exclusivo.</p>
+            <a href="login.html" class="boton">Cerrar sesión</a>
+        </section>
+
+    </main>
+
+    <div id="modalPlato" class="modal">
+        <div class="modal-contenido">
+            <a href="javascript:void(0)" class="cerrar" onclick="cerrarModalPlato()">&times;</a>
+            
+            <div class="modal-texto" style="width: 100%; text-align: left;">
+                <h2 id="tituloModalPlato" style="color: #a67c00; margin-bottom: 20px;">Agregar Nuevo Plato</h2>
+                
+                <label for="nuevo-nombre">Nombre del plato:</label>
+                <input type="text" id="nuevo-nombre" placeholder="Ej: Tallarín Saltado" required style="margin-bottom: 15px;">
+
+                <label for="nuevo-precio">Precio (S/):</label>
+                <input type="number" id="nuevo-precio" step="0.10" placeholder="Ej: 35.50" required style="margin-bottom: 15px;">
+
+                <label for="nuevo-desc">Descripción breve:</label>
+                <textarea id="nuevo-desc" rows="2" placeholder="Describe los ingredientes del plato..." style="margin-bottom: 15px;"></textarea>
+
+                <label for="nuevo-img">Foto del plato (opcional; al editar, si no eliges otra se conserva la actual):</label>
+                <input type="file" id="nuevo-img" accept="image/*" style="padding: 10px; background: #eee; margin-bottom: 25px; width: 100%; border-radius: 5px;">
+                
+                <button type="button" id="btnGuardarPlato" onclick="guardarNuevoPlato()" style="width: 100%;">Guardar Plato</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Panel del restaurante.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Inicio</a></p>
+                <p><a href="login.html">Cerrar sesión</a></p>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <p>restaurantes@saborexclusivo.com</p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">2026 Sabor Exclusivo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/clases.js" defer></script>
+    <script src="js/menu.js" defer></script>
+    <script src="js/formularios.js" defer></script>
+
+</body>
+</html>

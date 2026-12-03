@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Regístrate en Sabor Exclusivo como cliente o restaurante.">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Registro</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animacion.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="destacados.html">Destacados</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="galeria.html">Galería</a></li>                
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="reclamos.html">Reclamos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Crea tu Cuenta</h1>
+            <p>Únete a la comunidad gastronómica más grande de Arequipa.</p>
+        </section>
+
+        <section class="seccion">
+            <div class="registro-wrapper">
+                <input type="radio" name="tipo-usuario" id="opcion-cliente" checked>
+                <input type="radio" name="tipo-usuario" id="opcion-restaurante">
+                <div class="selector-tipo">
+                    <label for="opcion-cliente" class="tab-tipo">
+                        <img src="img/iconos/person-fill.svg" alt="Cliente" class="icono-tab">
+                        Soy Cliente
+                    </label>
+                    <label for="opcion-restaurante" class="tab-tipo">
+                        <img src="img/iconos/fork-knife.svg" alt="Restaurante" class="icono-tab">
+                        Soy Restaurante
+                    </label>
+                </div>
+                <form action="#" method="post" class="form-registro" id="formRegistro">
+                    <div class="opciones-cliente">
+                        <h2>Datos Personales</h2>
+                        <label for="nombres-cli">Nombres:</label>
+                        <input type="text" id="nombres-cli" name="nombres-cli" placeholder="Ingrese sus nombres" required>
+                        <label for="apellidos-cli">Apellidos:</label>
+                        <input type="text" id="apellidos-cli" name="apellidos-cli" placeholder="Ingrese sus apellidos" required>
+                        <label for="dni-cli">DNI:</label>
+                        <input type="text" id="dni-cli" name="dni-cli" pattern="[0-9]{8}" placeholder="8 dígitos" required>
+                        <label for="correo-cli">Correo electrónico:</label>
+                        <input type="email" id="correo-cli" name="correo-cli" placeholder="ejemplo@correo.com" required>
+                        <label for="usuario-cli">Nombre de usuario:</label>
+                        <input type="text" id="usuario-cli" name="usuario-cli" placeholder="Elige un usuario" required>
+                        <label for="password-cli">Contraseña:</label>
+                        <input type="password" id="password-cli" name="password-cli" minlength="6" placeholder="Mínimo 6 caracteres" required>
+                        <label for="fecha-cli">Fecha de nacimiento:</label>
+                        <input type="date" id="fecha-cli" name="fecha-cli">
+                        <label for="genero-cli">Género:</label>
+                        <select id="genero-cli" name="genero-cli">
+                            <option value="">Seleccione</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="otro">Otro</option>
+                            <option value="prefiero-no-decir">Prefiero no decir</option>
+                        </select>
+                        <h2>Preferencias de Cliente</h2>
+                        <label for="comida-fav">Tipo de comida favorita:</label>
+                        <select id="comida-fav" name="comida-fav">
+                            <option value="">Seleccione</option>
+                            <option value="peruana">Comida peruana</option>
+                            <option value="japonesa">Comida japonesa</option>
+                            <option value="italiana">Comida italiana</option>
+                            <option value="parrillas">Parrillas</option>
+                            <option value="mariscos">Mariscos</option>
+                            <option value="criolla">Comida criolla</option>
+                        </select>
+                        <label for="zona">Zona de Arequipa:</label>
+                        <select id="zona" name="zona">
+                            <option value="">Seleccione</option>
+                            <option value="centro">Centro Histórico</option>
+                            <option value="cayma">Cayma</option>
+                            <option value="yanahuara">Yanahuara</option>
+                            <option value="cerro-colorado">Cerro Colorado</option>
+                            <option value="paucarpata">Paucarpata</option>
+                            <option value="sachaca">Sachaca</option>
+                        </select>
+                        <label for="frecuencia">¿Con qué frecuencia sales a comer fuera?</label>
+                        <select id="frecuencia" name="frecuencia">
+                            <option value="">Seleccione</option>
+                            <option value="diario">Todos los días</option>
+                            <option value="semanal">1-2 veces por semana</option>
+                            <option value="mensual">Algunas veces al mes</option>
+                            <option value="ocasional">Ocasionalmente</option>
+                        </select>
+                        <div class="notificaciones">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="promociones" checked>
+                                <span>Quiero recibir promociones y descuentos exclusivos</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="newsletter" checked>
+                                <span>Suscribirme al boletín gastronómico semanal</span>
+                            </label> 
+                        </div>
+                    </div>
+                    <div class="opciones-restaurante">
+                        <h2>Datos del Representante</h2>
+                        <label for="nombres-rep">Nombres:</label>
+                        <input type="text" id="nombres-rep" name="nombres-rep" placeholder="Ingrese sus nombres" required>
+                        <label for="apellidos-rep">Apellidos:</label>
+                        <input type="text" id="apellidos-rep" name="apellidos-rep" placeholder="Ingrese sus apellidos" required>
+                        <label for="dni-rep">DNI del representante:</label>
+                        <input type="text" id="dni-rep" name="dni-rep" pattern="[0-9]{8}" placeholder="8 dígitos" required>
+                        <label for="correo-rep">Correo electrónico:</label>
+                        <input type="email" id="correo-rep" name="correo-rep" placeholder="ejemplo@correo.com" required>
+                        <label for="telefono-rep">Teléfono de contacto:</label>
+                        <input type="tel" id="telefono-rep" name="telefono-rep" placeholder="+51 987 654 321" required>
+                        <label for="usuario-rep">Nombre de usuario:</label>
+                        <input type="text" id="usuario-rep" name="usuario-rep" placeholder="Elige un usuario" required>
+                        <label for="password-rep">Contraseña:</label>
+                        <input type="password" id="password-rep" name="password-rep" minlength="6" placeholder="Mínimo 6 caracteres" required>
+                        <h2>Datos del Restaurante</h2>
+                        <label for="nombre-local">Nombre del restaurante:</label>
+                        <input type="text" id="nombre-local" name="nombre-local" placeholder="Ej: Zig Zag" required>
+                        <label for="ruc">RUC:</label>
+                        <input type="text" id="ruc" name="ruc" pattern="[0-9]{11}" placeholder="11 dígitos" required>
+                        <label for="tipo-local">Categoría del local:</label>
+                        <select id="tipo-local" name="tipo-local" required>
+                            <option value="">Seleccione</option>
+                            <option value="bar">Bar</option>
+                            <option value="cafeteria">Cafetería</option>
+                            <option value="restaurante">Restaurante</option>
+                            <option value="chifa">Chifa</option>
+                            <option value="grill">Grill</option>
+                            <option value="campestre">Campestre</option>
+                        </select>
+                        <label for="direccion-local">Dirección:</label>
+                        <input type="text" id="direccion-local" name="direccion-local" placeholder="Av. Principal 123, Distrito" required>
+                        <label for="aforo">Aforo máximo (número de personas):</label>
+                        <input type="number" id="aforo" name="aforo" min="1" max="500" placeholder="Ej: 50">
+                        <label for="horario">Horario de atención:</label>    
+                        <input type="text" id="horario" name="horario" placeholder="Ej: Lun-Dom 12:00 - 23:00">
+                        <label for="descripcion-local">Descripción breve del local:</label>
+                        <textarea id="descripcion-local" name="descripcion-local" rows="4" placeholder="Cuéntanos qué hace especial a tu restaurante..."></textarea>
+                    </div>
+                    <label class="terminos">
+                        <input type="checkbox" name="terminos" required>Acepto los términos y condiciones y la política de privacidad.
+                    </label>
+                    <button type="submit">Registrarme</button>
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Descubre nuevas experiencias.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Inicio</a></p>
+                <p><a href="contacto.html">Contacto</a></p>
+            </div>
+            <div>
+                <h3>Contacto</h3>
+                <p>contacto@saborexclusivo.com</p>
+            </div>
+        </div>
+        <p class="copyright">2026 Sabor Exclusivo</p>
+    </footer>
+    <script src="js/main.js" defer></script>
+    <script src="js/registro.js" defer></script>
+
+</body>
+
+</html>

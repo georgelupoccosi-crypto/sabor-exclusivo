@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Promociones y descuentos exclusivos de Sabor Exclusivo.">
+    <meta name="keywords" content="promociones, descuentos, ofertas, restaurantes, Arequipa">
+    <meta name="author" content="Sabor Exclusivo">
+    <title>Sabor Exclusivo | Promociones</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/animacion.css">
+    <link rel="stylesheet" href="css/panel.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.jpg" alt="Sabor Exclusivo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="categorias.html">Categorías</a></li>
+                <li><a href="destacados.html">Destacados</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="galeria.html">Galería</a></li>                
+                <li><a href="registro.html">Registro</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="reclamos.html">Reclamos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="promociones.html">Promociones</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="pagina-titulo">
+            <h1>Promociones</h1>
+            <p>Descuentos exclusivos para nuestra comunidad gastronómica.</p>
+        </section>
+
+        <section class="seccion">
+
+            <h2>Ofertas de la Semana</h2>
+            <p class="subtitulo">Válidas hasta el 30 de junio de 2026.</p>
+
+            <div class="contenedor-categorias animar-fade-in">
+
+                <article class="promo-card">
+                    <span class="promo-descuento">-30%</span>
+                    <img src="img/destacado1.jpg" alt="Chicha">
+                    <h3>Chicha</h3>
+                    <p>30% de descuento en tu segundo plato.</p>
+                    <div class="precio">
+                        <span class="precio-antes">S/ 80</span>
+                        <span class="precio-ahora">S/ 56</span>
+                    </div>
+                    <a href="reservas.html" class="boton">Reservar con descuento</a>
+                </article>
+
+                <article class="promo-card">
+                    <span class="promo-descuento">2x1</span>
+                    <img src="img/destacado2.jpg" alt="Lautrec Cafe">
+                    <h3>Lautrec Cafe</h3>
+                    <p>2x1 en cafés de especialidad todos los martes.</p>
+                    <div class="precio">
+                        <span class="precio-antes">S/ 28</span>
+                        <span class="precio-ahora">S/ 14</span>
+                    </div>
+                    <a href="reservas.html" class="boton">Reservar con descuento</a>
+                </article>
+
+                <article class="promo-card">
+                    <span class="promo-descuento">-25%</span>
+                    <img src="img/destacado3.jpg" alt="Las Espadas de Manolo">
+                    <h3>Las Espadas de Manolo</h3>
+                    <p>25% en parrillas para grupos de 4 o más personas.</p>
+                    <div class="precio">
+                        <span class="precio-antes">S/ 120</span>
+                        <span class="precio-ahora">S/ 90</span>
+                    </div>
+                    <a href="reservas.html" class="boton">Reservar con descuento</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion fondo-claro">
+
+            <h2>Promociones por Categoría</h2>
+
+            <div class="contenedor-categorias">
+
+                <article class="card">
+                    <img src="img/bares.jpg" alt="Bares">
+                    <h3>Bares</h3>
+                    <p>Happy hour extendido de 18:00 a 21:00.</p>
+                    <a href="categorias.html" class="boton">Ver bares</a>
+                </article>
+
+                <article class="card">
+                    <img src="img/cafeterias.jpg" alt="Cafeterías">
+                    <h3>Cafeterías</h3>
+                    <p>2x1 en bebidas calientes los martes.</p>
+                    <a href="categorias.html" class="boton">Ver cafeterías</a>
+                </article>
+
+                <article class="card">
+                    <img src="img/grills.jpg" alt="Grills">
+                    <h3>Grills</h3>
+                    <p>Descuento del 20% en cortes premium.</p>
+                    <a href="categorias.html" class="boton">Ver grills</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion">
+
+            <h2>Suscríbete para más descuentos</h2>
+            <p class="subtitulo">Recibe promociones exclusivas cada semana en tu correo.</p>
+
+            <form action="#" method="post" class="form-contacto" style="max-width: 600px;" data-confirmacion="¡Suscripción exitosa!\n\nPronto recibirás nuestras promociones en tu correo.">
+
+                <label for="correo-promo">Correo electrónico:</label>
+                <input type="email" id="correo-promo" name="correo-promo" placeholder="ejemplo@correo.com" required>
+
+                <label class="checkbox-item">
+                    <input type="checkbox" name="acepto-promo" required>
+                    <span>Acepto recibir promociones y la política de privacidad.</span>
+                </label>
+
+                <button type="submit">Suscribirme</button>
+
+            </form>
+
+        </section>
+
+        <section class="cta">
+            <h2>¿Listo para disfrutar?</h2>
+            <p>Reserva tu mesa y aprovecha estas promociones exclusivas.</p>
+            <a href="reservas.html" class="boton">Hacer una reserva</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-contenido">
+            <div>
+                <h3>Sabor Exclusivo</h3>
+                <p>Descubre nuevas experiencias.</p>
+            </div>
+            <div>
+                <h3>Navegación</h3>
+                <p><a href="index.html">Inicio</a></p>
+                <p><a href="reservas.html">Reservas</a></p>
+                <p><a href="contacto.html">Contacto</a></p>
+            </div>
+            <div>
+                <h3>Síguenos</h3>
+                <div class="redes-sociales">
+                    <a href="https://www.facebook.com" target="_blank" aria-label="Facebook">
+                        <img src="img/iconos/facebook.svg" alt="Facebook">
+                    </a>
+                    <a href="https://www.instagram.com" target="_blank" aria-label="Instagram">
+                        <img src="img/iconos/instagram.svg" alt="Instagram">
+                    </a>
+                    <a href="https://www.tiktok.com" target="_blank" aria-label="TikTok">
+                        <img src="img/iconos/tiktok.svg" alt="TikTok">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">2026 Sabor Exclusivo. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/formularios.js" defer></script>
+</body>
+</html>
